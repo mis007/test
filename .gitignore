@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+/dist
+
+# Production
+/build
+
+# Logs
+logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Tauri
+/src-tauri/target/
+/src-tauri/.cargo/
+
+# Database files
+*.db
+*.sqlite
+*.lance
+
+# Temp files
+*.tmp
+*.temp

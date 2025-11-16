@@ -1,0 +1,25 @@
+{
+  "id": "poi_donglired_xinhaijinianguan001",
+  "name": "永春辛亥革命纪念馆",
+  "desc": "为弘扬郑玉指精神而建，30多位华侨追随孙中山，捐资革命。",
+  "intro_voice": "这里是东里村的骄傲！郑玉指先生捐家财、照顾孙中山家属，孙中山亲颁旌义状！",
+  "gps": [118.20524049, 25.23411225],
+  "landmark": "东里郑氏宗祠内",
+  "recognizable": ["青石板台阶", "老式木桌", "革命标语拓片", "煤油灯", "郑氏宗祠标识"],
+  "duration": "20分钟",
+  "open_time": "全年",
+  "tips": "院内禁止吸烟",
+  "related_knowledge": ["history"],
+  "shopping": [
+    {
+      "name": "旌义状书签",
+      "price": 25
+    }
+  ],
+  "offline_navigation": {
+    "reference_point": "东里郑氏宗祠",
+    "directions": "从村口沿主路直行约200米，可见郑氏宗祠标识",
+    "landmark_description": "传统闽南建筑风格的宗祠，门前有石狮"
+  },
+  "images": []
+}
